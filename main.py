@@ -5,9 +5,11 @@ Locally, set MAKEFUN_OUTPUT_DIR to write somewhere else.
 """
 import os
 
-# v2: the GPS line was a familiar joke with a soft ending. This one is a
-# concrete, everyday moment pushed to an absurd standoff, said with a straight face.
-LINE = "Sorry I'm late, I held the door for someone still in the parking lot and neither of us would back down."
+# v3 (after round 1 ranked the door standoff 2810th of 3,700): the standoff
+# needs the reader to picture two people and a parking lot before it pays off.
+# A horoscope draft was quick but soft. This one is half the length, the
+# reason makes being late worse, not better, and it is said with a straight face.
+LINE = "Sorry I'm late, I got here an hour early, got bored, and went home."
 
 
 def check(line: str) -> str:
