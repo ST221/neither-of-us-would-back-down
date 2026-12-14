@@ -5,11 +5,13 @@ Locally, set MAKEFUN_OUTPUT_DIR to write somewhere else.
 """
 import os
 
-# v3 (after round 1 ranked the door standoff 2810th of 3,700): the standoff
-# needs the reader to picture two people and a parking lot before it pays off.
-# A horoscope draft was quick but soft. This one is half the length, the
-# reason makes being late worse, not better, and it is said with a straight face.
-LINE = "Sorry I'm late, I got here an hour early, got bored, and went home."
+# v4 (round 2 ranked "an hour early, got bored, went home" 1305th of 4,099):
+# short and clean, but it is an old joke, so it loses on "surprising".
+# Drafts judged pairwise against it: a goose blocking the car (geese jokes are
+# everywhere and "negotiate" blurred the punchline), a toddler picking the
+# outfit (soft), and this one, which wins on specific + absurd + deadpan:
+# the speaker treats a stranger's cat as a matter of jurisdiction.
+LINE = "Sorry I'm late, my neighbor's cat fell asleep on my car keys and it's not my cat, so I didn't feel I had the authority."
 
 
 def check(line: str) -> str:
